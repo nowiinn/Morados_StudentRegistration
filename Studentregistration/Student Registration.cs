@@ -101,7 +101,7 @@ namespace Studentregistration
                 _editingStudent.Birthdate = DateTime.Parse(birthdate);
                 _editingStudent.Course = course;
                 _editingStudent.Year = year;
-                _editingStudent.ImageLocation = ImageSelected!;   // update if new image was chosen
+                _editingStudent.ImageLocation = ImageSelected!; 
                 _editingStudent.ImageData = imageData;
             }
 
@@ -159,7 +159,6 @@ namespace Studentregistration
             }
         }
 
-        // The rest of your existing methods (empty event handlers etc.)
         private void button1_Click(object sender, EventArgs e) { }
         private void label2_Click(object sender, EventArgs e) { }
         private void label3_Click(object sender, EventArgs e) { }
